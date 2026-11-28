@@ -13,3 +13,12 @@ ciertos parámetros a la hora de adjudicarla; al introducirla correctamente al f
 ![](/img/Log.PNG)
 
 ![](/img/AdministratorPage.PNG)
+
+Pero ahora mismo, como hemos pasado rápido desde la instalación hasta este punto, los usuarios que creemos siempre serán administradores y no queremos eso, por obvios motivos,
+cualquier persona podría hacer cambios sin preguntar o cosas peores, para eso debemos añadir nuevas etiquetas de usuarios.
+Desde la interfaz, podemos entrar en la administración y buscar una sección llamada "**Patrons and Circulation**", en su interior tendremos acceso a las categorías de ususario,
+se nos presenta en su interior una tabla con los usuarios creados; ahora mismo sólo veremos la categoría de Admin, del tipo "**Staff**" y este tipo es lo que debemos tener
+cuidado a la hora de crear nuevas categorías de usuario; cuando tienen este tipo, los usuarios pueden acceder a la interfaz administrativa y cambiar lo que les plazca;
+el aspecto base tras nuestra instalación, es la siguiente:
+
+![](/img/Category1.PNG)
