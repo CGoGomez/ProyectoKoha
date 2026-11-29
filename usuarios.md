@@ -22,3 +22,7 @@ cuidado a la hora de crear nuevas categorías de usuario; cuando tienen este tip
 el aspecto base tras nuestra instalación, es la siguiente:
 
 ![](/img/Category1.PNG)
+
+Aunque seguramente haya la pregunta de "*¿No se puede configurar por medio de archivos de configuración?*" y yo digo: Sí pero no. Si bien no hay nada que evite que se configure desde los archivos
+en verdad se recomienda más hacerlo desde la interfaz web por motivos de seguridad y coherencia; además, desde los archivos de configuración por lo general, son referentes a la configuración
+general. Por eso es recomendable hacerlo desde la interfaz administrativa, un conjunto de motivos de seguridad, integridad, persistencia y mantenimiento.
