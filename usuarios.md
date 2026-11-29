@@ -26,3 +26,15 @@ el aspecto base tras nuestra instalación, es la siguiente:
 Aunque seguramente haya la pregunta de "*¿No se puede configurar por medio de archivos de configuración?*" y yo digo: Sí pero no. Si bien no hay nada que evite que se configure desde los archivos
 en verdad se recomienda más hacerlo desde la interfaz web por motivos de seguridad y coherencia; además, desde los archivos de configuración por lo general, son referentes a la configuración
 general. Por eso es recomendable hacerlo desde la interfaz administrativa, un conjunto de motivos de seguridad, integridad, persistencia y mantenimiento.
+Añadir una nueva categoría de usuario es sencillo, sólo hay que añadir una etiqueta, con su propia designación; luego tendremos la pestaña de usuarios donde podremos añadir a uno nuevo.
+
+![](/img/Pre-patron.PNG)
+
+![](/img/add.PNG)
+
+La interfaz de agregación de usuario es sencilla, fácil de comprender, varios campos a rellenar; el campo importante es la contraseña, que usa el formato predeterminado (8 caracteres, una mayúscula, una minúscula
+y un número), lo mismo que con la contraseña de administrador. Luego tras completar la información adecuada se añadirá el usuario. Pero no te asustes si no lo ves, tiene una explicación, ordena
+automáticamente por orden alfabético; nosotros podemos buscar por cualquiera de los campos que hayamos rellenado y saldrá en los resultados. Si no indicamos nada y buscamos, entonces tendremos el listado
+de los usuarios, en este caso tenemos 2: El administrador y un usuario de la categoría adulto.
+
+![](/img/usuarios.PNG)
