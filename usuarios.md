@@ -38,3 +38,9 @@ automáticamente por orden alfabético; nosotros podemos buscar por cualquiera d
 de los usuarios, en este caso tenemos 2: El administrador y un usuario de la categoría adulto.
 
 ![](/img/usuarios.PNG)
+
+Ahora quedaría comprobar que los usuarios pueden acceder y consultar los libros de la biblioteca, pero como no tenemos libros actualmente en su interior, pues podemos aplazar esta prueba hasta el
+apartado de **Pruebas de Funcionamiento** que seguirá luego. Por ahora, nos conformamos con saber que podemos añadir las categorías necesarias; con recordar que a los usuarios normales no debemos
+otorgarles el rol de "Staff" entonces estará todo en orden. Para el próximo paso, tenemos los backups, este será un paso importante.
+
+[Koha: Puesta a Punto](puesta.md)|[Inicio](README.md)|[Seguridad y Backups](backup.md)
