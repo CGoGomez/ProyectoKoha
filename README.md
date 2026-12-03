@@ -8,7 +8,7 @@
 3. [Instalación y Configuración del Entorno Virtual](entorno.md)
 4. [Instalación y Configuración de los Servicios de Red](red.md)
 5. [Koha: Puesta a Punto](puesta.md)
-6. Administración y Gestión de Usuarios
+6. [Administración y Gestión de Usuarios](usuarios.md)
 7. Seguridad y Back-Ups
 8. Pruebas de Funcionamiento
 9. Conclusiones y Mejoras Posibles
