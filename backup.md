@@ -40,4 +40,4 @@ También es posible realizar un backup de la base de datos de forma exclusiva, s
 
 Algunas pruebas serán realizadas en el siguiente apartado, las pruebas de funcionamiento.
 
-[Administración y Gestión de Usuarios](usuarios.md)|[Inicio](README.md)|Pruebas de Funcionamiento](funciona.md)
+[Administración y Gestión de Usuarios](usuarios.md)|[Inicio](README.md)|[Pruebas de Funcionamiento](funciona.md)
