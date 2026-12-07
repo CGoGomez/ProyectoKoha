@@ -36,5 +36,8 @@ koha-restore /ruta/biblioteca-fecha.sql.gz /ruta/biblioteca-fecha.tar.gz
 
 ¿Has terminado de realizar las copias? Bien, el comando superior te permitirá recuperar las instancias que se hayan visto dañadas, **koha-restore** es nuestra herramienta para poner todo en orden. Aunque has de andar con
 ojo, el uso de ese comando restaura a como tuvieras la instancia al momento de crearse, si realizaste algún cambio posterior a la creación de estos archivos y restauras, todo cambio posterior se perderá.
-También es posible realizar un backup de la base de datos de forma exclusiva, si el problema es único a esta; sin embargo no veremos esa parte aquí, puesto que Koha ya nos otorga la manera de tener todo con un par de comandos
-no muy complejos.
+También es posible realizar un backup de la base de datos de forma exclusiva, si el problema es único a esta; sin embargo no veremos esa parte aquí, puesto que Koha ya nos otorga la manera de tener todo con un par de comandosno muy complejos.
+
+Algunas pruebas serán realizadas en el siguiente apartado, las pruebas de funcionamiento.
+
+[Administración y Gestión de Usuarios](usuarios.md)|[Inicio](README.md)|Pruebas de Funcionamiento](funciona.md)
