@@ -9,3 +9,19 @@ Lo ideal a comprobar es lo siguiente:
 - Préstamos desde la interfaz administrativa
 - Backups
 - Restauración de datos
+
+## Acceso del Usuario
+Vamos de una a nuestra OPAC, recordatorio de que se encuentra en **roundabound.biblioteca.es**, nos recibirá la interfaz principal, a nosotros nos interesa un pedacito ubicado en el centro y a la derecha, la caja de Login.
+Como hicimos antes, hemos añadido un usuario; bajo los criterios de las contraseñas que habíamos ajustado, en nuestro caso era 8 caracteres como mínimo, una mayúscula, una minúscula y números. El usuario, esta vez,
+corresponde al número de la tarjeta, nuestra contraseña en este entorno de prueba es la siguiente:
+- Una letra mayúscula correspondiente al tipo de lector: A (Adulto), M (menor)
+- El número de su carné de identidad (8 dígitos numéricos obligatorios)
+- La letra correspondiente a su documento, en minúscula.
+
+![](/img/LogScreen.PNG)
+
+Suponiendo que está todo correcto, y más nos vale que lo esté, el usuario podrá acceder a la OPAC sin problemas; tendremos un resumen de quien es el usuario, arriba del todo el nombre con su respectiva bienvenida;
+desde ahí podremos hacer log-out si lo deseamos. Una nota a aclarar, no es necesario tener la sesión iniciada para poder buscar libros; pero ese es el siguiente punto, por ahora, saber que la interfaz nada más iniciar
+sesión se ve como en la imagen siguiente es más que suficiente.
+
+![](/img/user.PNG)
