@@ -25,3 +25,12 @@ desde ahí podremos hacer log-out si lo deseamos. Una nota a aclarar, no es nece
 sesión se ve como en la imagen siguiente es más que suficiente.
 
 ![](/img/user.PNG)
+
+## Busqueda de Libros por Título
+Antes no teníamos nada dentro del catálogo, pero personalmente he añadido libros no existentes al catálogo (no voy a indagar en esta parte, se realiza desde la interfaz administrativa). La búsqueda se realiza
+desde la OPAC, no es necesario estar con la sesión iniciada, como ya expresé; funciona por medio de coincidencias de texto, cuanto más coincida mejor.
+
+![](/img/Search.PNG)
+
+Los libros existen y aparecen cuando hay coincidencia, busca en todos los campos, tanto en título como en otros campos; si quisiéramos que fuera exclusivamente por algo específico, como una segunda parte, podemos
+aplicar un filtro de búsqueda (como el título o autor) y tendremos el resultado más cercano a lo que buscamos.
