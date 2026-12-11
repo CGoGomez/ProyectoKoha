@@ -34,3 +34,9 @@ desde la OPAC, no es necesario estar con la sesión iniciada, como ya expresé; 
 
 Los libros existen y aparecen cuando hay coincidencia, busca en todos los campos, tanto en título como en otros campos; si quisiéramos que fuera exclusivamente por algo específico, como una segunda parte, podemos
 aplicar un filtro de búsqueda (como el título o autor) y tendremos el resultado más cercano a lo que buscamos.
+
+## Préstamos desde la interfaz administrativa
+
+Como toda biblioteca, permite el préstamo de libros, nosotros ahora tenemos usuarios y tenemos libros, los préstamos pueden ocurrir. Dentro de la interfaz administrativa tendremos un apartado llamado "**Circulación**" que nos presenta varias opciones, aquella que nos interesa ahora mismo es referente al prestar, el cual como lo tenemos en inglés sería la opción de "**Check out**"; ahí nos pedirá el número de tarjeta del usuario, aparecerá automáticamente la primera coincidencia, luego nos pedirá el código de barras de los libros a prestar, aquí no aparecerá la primera coincidencia, debemos escribir el código a mano, por lo general, la forma de catalogar un libro puede variar entre bibliotecas. Cuando todo esté terminado, el préstamo aparecerá automáticamente en la pestaña de "**Checkouts**" (habrá que pulsar un botón que te los muestra, pero está hecho) y podremos verlo en el resultado de la imagen de abajo.
+
+![](/img/Prestamo.PNG)
