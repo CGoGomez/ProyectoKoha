@@ -7,8 +7,7 @@ Lo ideal a comprobar es lo siguiente:
 - Acceso del usuario a su cuenta en la OPAC
 - Búsqueda de libros por título
 - Préstamos desde la interfaz administrativa
-- Backups
-- Restauración de datos
+- Backups y Restauración de datos
 
 ## Acceso del Usuario
 Vamos de una a nuestra OPAC, recordatorio de que se encuentra en **roundabound.biblioteca.es**, nos recibirá la interfaz principal, a nosotros nos interesa un pedacito ubicado en el centro y a la derecha, la caja de Login.
@@ -41,3 +40,8 @@ Como toda biblioteca, permite el préstamo de libros, nosotros ahora tenemos usu
 
 ![](/img/Prestamo.PNG)
 *Como nota adicional, para las devoluciones no hace falta incluir el número de la tarjeta del usuario, con introducir el código del libro que hayamos indicado, la devolución se habrá hecho correctamente.*
+
+## Backups y Restauración de Datos
+Este punto va a ir en conjunto porque forma parte de la misma prueba; vamos a realizar el backup en el momento actual, luego añadiremos un par de registros y volveremos a la versión previa. Como recordatorio, realizar el backup guarda el estado actual de la instancia, si añadimos algo al volver a lo guardado previamente entonces perderemos algunos datos; esto en verdad no es malo en algunas circunstancias, digamos que introducimos algún dato que no corresponde a lo que se sabe de varios usuarios o libros, en lugar de borrar uno por uno, volvemos atrás con el backup y nos soluciona de problemas. Recurrimos de nuevo a los comandos de backup, sólo tenemos una instancia, pero aunque podríamos usar aquel que lo hace con cada una, nosotros nos quedaremos con *Koha-dump* y *koha-restore* en esta ocasión.
+
+![](/img/dump.PNG)
