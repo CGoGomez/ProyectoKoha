@@ -10,7 +10,7 @@
 5. [Koha: Puesta a Punto](puesta.md)
 6. [Administración y Gestión de Usuarios](usuarios.md)
 7. [Seguridad y Back-Ups](backup.md)
-8. Pruebas de Funcionamiento
+8. [Pruebas de Funcionamiento](funciona.md)
 9. Conclusiones y Mejoras Posibles
 10. Bibliografía
 
